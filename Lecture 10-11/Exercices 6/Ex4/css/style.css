@@ -1,0 +1,80 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    padding: 50px 15px;
+}
+
+.timer-box {
+    width: 380px;
+    max-width: 100%;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid #d0d0d0;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+h1 {
+    font-size: 1.5em;
+    color: #222222;
+    margin-bottom: 20px;
+}
+
+#countDisplay {
+    font-size: 4em;
+    font-weight: bold;
+    color: #174b8a;
+    background-color: #eaf2ff;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+#statusText {
+    font-weight: bold;
+    color: #555555;
+    margin-bottom: 20px;
+    min-height: 22px;
+}
+
+button {
+    padding: 10px 14px;
+    margin: 4px;
+    border: none;
+    border-radius: 5px;
+    color: #ffffff;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#startBtn {
+    background-color: #2e7d32;
+}
+
+#startBtn:hover {
+    background-color: #1b5e20;
+}
+
+#pauseBtn {
+    background-color: #f57c00;
+}
+
+#pauseBtn:hover {
+    background-color: #e65100;
+}
+
+#resetBtn {
+    background-color: #607d8b;
+}
+
+#resetBtn:hover {
+    background-color: #455a64;
+}

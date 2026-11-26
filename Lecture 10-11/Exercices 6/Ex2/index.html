@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Άσκηση 2 - Υπολογιστής Παραγγελίας</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="order-box">
+        <h1>Υπολογιστής Παραγγελίας</h1>
+        <p class="info">Δωρεάν μεταφορικά για αγορές από 25.00 € και πάνω (αλλιώς +3.00 €).</p>
+
+        <div class="field">
+            <label for="priceInput">Τιμή τεμαχίου (€):</label>
+            <input type="number" id="priceInput" step="0.01" placeholder="π.χ. 8.50">
+        </div>
+
+        <div class="field">
+            <label for="quantityInput">Πλήθος τεμαχίων:</label>
+            <input type="number" id="quantityInput" placeholder="π.χ. 3">
+        </div>
+
+        <button type="button" id="calcButton">Υπολογισμός Συνόλου</button>
+
+        <div class="summary">
+            <p id="subtotalText"></p>
+            <p id="shippingText"></p>
+            <p id="finalTotalText"></p>
+        </div>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

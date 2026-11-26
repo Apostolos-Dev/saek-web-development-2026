@@ -1,0 +1,104 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef1f5;
+    color: #222222;
+    padding: 40px 15px;
+}
+
+.container {
+    width: 600px;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+    color: #174b8a;
+    margin-bottom: 20px;
+    font-size: 1.6em;
+}
+
+.controls {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #cccccc;
+    margin-bottom: 20px;
+}
+
+.control-item {
+    margin-bottom: 12px;
+}
+
+label {
+    display: inline-block;
+    width: 160px;
+    font-weight: bold;
+}
+
+select {
+    padding: 6px 10px;
+    border: 1px solid #999999;
+    border-radius: 4px;
+    font-size: 0.95em;
+}
+
+.buttons {
+    margin-top: 15px;
+}
+
+button {
+    padding: 9px 14px;
+    margin-right: 8px;
+    border: none;
+    border-radius: 5px;
+    color: #ffffff;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#showButton {
+    background-color: #174b8a;
+}
+
+#showButton:hover {
+    background-color: #0f3563;
+}
+
+#hideButton {
+    background-color: #6c757d;
+}
+
+#hideButton:hover {
+    background-color: #545b62;
+}
+
+#noticeCard {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    border: 2px solid #174b8a;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+#noticeCard h2 {
+    color: #174b8a;
+    margin-bottom: 12px;
+}
+
+#previewText {
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+#extraDetails {
+    padding-top: 12px;
+    border-top: 1px dashed #999999;
+    line-height: 1.6;
+}
