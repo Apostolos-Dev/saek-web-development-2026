@@ -6,4 +6,5 @@ Lab Exercises for the course Web Applications Development Tools <br>
 [5] 5 Lecture ✅ <br>
 [6] 6-7 Lecture ✅<br>
 [7] 8-9 Lecture ✅<br>
-[7] 10-11 Lecture ✅
+[8] 10-11 Lecture ✅
+
