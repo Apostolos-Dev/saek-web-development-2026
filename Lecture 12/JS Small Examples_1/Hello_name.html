@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <title>Άσκηση 3</title>
+  <style>
+    body { text-align: center; padding-top: 50px; font-family: Arial; }
+  </style>
+</head>
+<body>
+
+  <input type="text" id="kouti" placeholder="Γράψε το όνομά σου">
+  <button onclick="deikse()">OK</button>
+
+  <h2 id="apotelesma"></h2>
+
+  <script>
+    function deikse() {
+      let onoma = document.getElementById("kouti").value;
+      document.getElementById("apotelesma").innerHTML = "Γεια σου " + onoma;
+    }
+  </script>
+
+</body>
+</html>

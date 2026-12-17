@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <title>Το χριστουγεννιάτικο δέντρο μου</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>🎄 Στόλισε το δέντρο σου! 🎄</h1>
+
+    <div class="tree">
+        <p id="decorations">🎄</p>
+    </div>
+
+    <p>Πόσα στολίδια θέλεις να βάλεις;</p>
+
+    <input type="number" id="number" min="1" max="10">
+
+    <p>Επίλεξε χρώμα:</p>
+
+    <select id="color">
+        <option value="🔴">Κόκκινο</option>
+        <option value="🔵">Μπλε</option>
+        <option value="🟡">Κίτρινο</option>
+        <option value="🟢">Πράσινο</option>
+        <option value="🟣">Μωβ</option>
+    </select>
+
+    <p>Επίλεξε σχήμα:</p>
+
+    <select id="shape">
+        <option value="ball">Μπάλες</option>
+        <option value="star">Αστέρια</option>
+    </select>
+
+    <br><br>
+
+    <button onclick="decorate()">Στόλισε!</button>
+
+    <p id="message"></p>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Άσκηση 5 - Έλεγχος Βαθμολογίας</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="grade-card">
+        <h1>Έλεγχος Βαθμολογίας Μαθήματος</h1>
+        <p class="rule">
+            Κανόνας επιτυχίας: Μέσος όρος &ge; 5.00 <strong>ΚΑΙ</strong> βαθμός εξέτασης &ge; 5.00.
+        </p>
+
+        <div class="field">
+            <label for="labGrade">Βαθμός Εργαστηρίου (0–10):</label>
+            <input type="number" id="labGrade" step="0.5" placeholder="π.χ. 7.5">
+        </div>
+
+        <div class="field">
+            <label for="examGrade">Βαθμός Εξέτασης (0–10):</label>
+            <input type="number" id="examGrade" step="0.5" placeholder="π.χ. 6">
+        </div>
+
+        <button type="button" id="evaluateBtn">Υπολογισμός Αποτελέσματος</button>
+
+        <div id="outcomeBox">
+            <p id="avgText"></p>
+            <p id="statusText"></p>
+        </div>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

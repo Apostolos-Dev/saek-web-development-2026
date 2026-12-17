@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Άθροισμα ψηφίων τριψήφιου αριθμού</title>
+</head>
+<body>
+  <h1>Άθροισμα ψηφίων τριψήφιου αριθμού</h1>
+
+  <label for="number">Δώσε έναν ακέραιο από 100 έως 999</label>
+  <input type="number" id="number" min="100" max="999" step="1">
+  <button type="button" onclick="sumDigits()">Πρόσθεσε τα ψηφία</button>
+  <p id="result" role="status"></p>
+
+  <script>
+    function sumDigits() {
+      const number = document.getElementById("number").valueAsNumber;
+      const result = document.getElementById("result");
+
+      if (!Number.isInteger(number) || number < 100 || number > 999) {
+        result.textContent = "Δώσε έναν ακέραιο από 100 έως 999.";
+        return;
+      }
+
+      // Η Math.floor αφαιρεί το δεκαδικό μέρος για τους θετικούς αριθμούς.
+      // Το % 10 δίνει το υπόλοιπο της διαίρεσης με το 10.
+      const hundreds = Math.floor(number / 100);
+      const tens = Math.floor(number / 10) % 10;
+      const units = number % 10;
+
+      // Παράδειγμα για το 352: 3 + 5 + 2 = 10.
+      const sum = hundreds + tens + units;
+      result.textContent = hundreds + " + " + tens + " + " + units + " = " + sum;
+    }
+  </script>
+</body>
+</html>

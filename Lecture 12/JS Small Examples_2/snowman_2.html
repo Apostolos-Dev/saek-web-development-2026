@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <title>Απλός Χιονάνθρωπος</title>
+    
+    <style>
+        /* 1. ΦΟΝΤΟ ΣΕΛΙΔΑΣ */
+        body {
+            background-color: #1e3799;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding-top: 30px;
+        }
+
+        /* 2. ΤΟ ΣΩΜΑ ΤΟΥ ΧΙΟΝΑΝΘΡΩΠΟΥ */
+        .head {
+            width: 80px;
+            height: 80px;
+            background-color: white;
+            border-radius: 50%;
+            margin: 20px auto 0 auto;
+        }
+
+        .face {
+            padding-top: 25px;
+            color: black;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .body {
+            width: 130px;
+            height: 130px;
+            background-color: white;
+            border-radius: 50%;
+            margin: -5px auto;
+            padding-top: 15px;
+        }
+
+        /* 3. ΤΑ ΑΞΕΣΟΥΑΡ (Αόρατα στην αρχή, αλλά κρατάνε τη θέση τους!) */
+        .scarf {
+            width: 85px;
+            height: 18px;
+            background-color: #e55039;
+            border-radius: 10px;
+            margin: -5px auto;
+            visibility: hidden; /* Αόρατο, αλλά πιάνει χώρο! */
+        }
+
+        .all-buttons {
+            visibility: hidden; /* Αόρατο στην αρχή */
+        }
+
+        .dot {
+            width: 15px;
+            height: 15px;
+            background-color: #0c2461;
+            border-radius: 50%;
+            margin: 15px auto;
+        }
+
+        /* 4. ΚΟΥΜΠΙΑ ΕΛΕΓΧΟΥ */
+        button {
+            background-color: #f6b93b;
+            border: none;
+            padding: 12px 20px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 8px;
+            cursor: pointer;
+            margin: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>⛄ Ντύσε τον Χιονάνθρωπο!</h1>
+
+    <div>
+        <button onclick="toggleScarf()">🧣 Κασκόλ</button>
+        <button onclick="toggleButtons()">🔵 Κουμπιά</button>
+    </div>
+
+    <!-- Ο ΧΙΟΝΑΝΘΡΩΠΟΣ -->
+    <div class="head">
+        <div class="face">• 🥕 •</div>
+    </div>
+
+    <div id="myScarf" class="scarf"></div>
+
+    <div class="body">
+        <div id="myButtons" class="all-buttons">
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+        </div>
+    </div>
+     <h2 id="speech">Μπρρρ, κρυώνω! 🥶</h2>
+    <!-- 5. JAVASCRIPT -->
+    <script>
+        
+        // Διακόπτης για το Κασκόλ
+        function toggleScarf() {
+            let scarf = document.getElementById("myScarf");
+              let speech = document.getElementById("speech");
+            
+            // Αν είναι ορατό ("visible"), κάν' το αόρατο ("hidden")
+            if (scarf.style.visibility === "visible") {
+                scarf.style.visibility = "hidden";
+                speech.innerText = "Μπρρρ, κρυώνω! 🥶";
+            } else {
+                scarf.style.visibility = "visible";
+                speech.innerText = "Ευχαριστώ, ζεστάθηκα! 😊";
+            }
+        }
+
+        // Διακόπτης για τα Κουμπιά
+        function toggleButtons() {
+            let buttons = document.getElementById("myButtons");
+            
+            if (buttons.style.visibility === "visible") {
+                buttons.style.visibility = "hidden";
+            } else {
+                buttons.style.visibility = "visible";
+            }
+        }
+
+    </script>
+
+</body>
+</html>

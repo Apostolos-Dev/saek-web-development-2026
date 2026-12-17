@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <title>Αυτοκίνητο Μπρος - Πίσω</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding-top: 40px;
+    }
+
+    /* Ο δρόμος πάνω στον οποίο κινείται το αυτοκίνητο */
+    #dromos {
+      width: 600px;
+      height: 80px;
+      margin: 30px auto;
+      border-bottom: 6px dashed black; /* Η διακεκομμένη γραμμή του δρόμου */
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Το αυτοκίνητο (emoji) */
+    #amaksi {
+      font-size: 60px;
+      position: absolute;
+      left: 250px;       /* Αρχική θέση στη μέση */
+      transition: 0.2s;  /* Κάνει την κίνηση ομαλή */
+    }
+
+    button {
+      padding: 12px 24px;
+      font-size: 18px;
+      margin: 10px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Οδήγησε το Αυτοκίνητο!</h1>
+
+  <!-- Ο δρόμος και το αυτοκίνητο -->
+  <div id="dromos">
+    
+	<!-- Πάτησε μαζί τα πλήκτρα Windows + . (τελεία) ή Windows + ; (ερωτηματικό).
+	      Θα ανοίξει το παράθυρο με τα emoji των Windows —
+       διάλεξε όποιο θες (π.χ. 🚗, 🚀, 🚲, ⚽) και θα μπει κατευθείαν στον κώδικα!-->
+
+    <div id="amaksi">🚗</div>
+  </div>
+
+  <!-- Τα δύο κουμπιά ελέγχου -->
+  <button onclick="aristera()">⬅️ Πίσω</button>
+  <button onclick="deksia()">Μπρος ➡️</button>
+
+  <script>
+    // Αποθηκεύουμε την αρχική θέση του αυτοκινήτου (250 pixels από αριστερά)
+    let thesi = 250;
+
+    function deksia() {
+      thesi = thesi + 40; // Προσθέτουμε 40 pixels για να πάει δεξιά
+      document.getElementById("amaksi").style.left = thesi + "px";
+    }
+
+    function aristera() {
+      thesi = thesi - 40; // Αφαιρούμε 40 pixels για να πάει αριστερά
+      document.getElementById("amaksi").style.left = thesi + "px";
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <title>Ταξίδια Παντού</title>
+    <link rel="stylesheet" href="style_travel.css">
+</head>
+
+<body>
+
+    <h1>Ταξίδια Παντού</h1>
+    <h2>Ανακαλύψτε τον κόσμο μαζί μας!</h2>
+
+    <img src="images/travel.jpg" alt="Ταξίδια">
+
+    <p>
+        Το ταξιδιωτικό γραφείο <b>Ταξίδια Παντού</b>
+        σας προσφέρει μοναδικές διακοπές σε όλο τον κόσμο.
+        Επιλέξτε τον αγαπημένο σας προορισμό και ετοιμαστείτε
+        για μια αξέχαστη εμπειρία!
+    </p>
+
+    <hr>
+
+    <h2>Οι προορισμοί μας</h2>
+
+    <div class="city">
+        <h3>Παρίσι</h3>
+        <img src="images/paris.jpg" alt="Παρίσι">
+        <p>Επισκεφθείτε την πόλη του φωτός και τον Πύργο του Άιφελ.</p>
+    </div>
+
+    <div class="city">
+        <h3>Ρώμη</h3>
+        <img src="images/rome.jpg" alt="Ρώμη">
+        <p>Γνωρίστε την ιστορία και τα αξιοθέατα της αιώνιας πόλης.</p>
+    </div>
+
+    <div class="city">
+        <h3>Λονδίνο</h3>
+        <img src="images/london.jpg" alt="Λονδίνο">
+        <p>Ανακαλύψτε τα μουσεία και τα αξιοθέατα του Λονδίνου.</p>
+    </div>
+
+    <h2>Οι ταξιδιωτικές μας προσφορές</h2>
+
+    <table id="offers">
+        <tr>
+            <th>Προορισμός</th>
+            <th>Ημέρες</th>
+            <th>Τιμή</th>
+        </tr>
+
+        <tr>
+            <td>Παρίσι</td>
+            <td>4</td>
+            <td>450 €</td>
+        </tr>
+
+        <tr>
+            <td>Ρώμη</td>
+            <td>3</td>
+            <td>320 €</td>
+        </tr>
+
+        <tr>
+            <td>Λονδίνο</td>
+            <td>5</td>
+            <td>520 €</td>
+        </tr>
+    </table>
+
+    <h2>Φόρμα ενδιαφέροντος</h2>
+
+    <form>
+
+        <label>Ονοματεπώνυμο:</label><br>
+        <input type="text" required><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" required><br><br>
+
+        <label>Επιλέξτε προορισμό:</label><br>
+        <select>
+            <option>Παρίσι</option>
+            <option>Ρώμη</option>
+            <option>Λονδίνο</option>
+        </select><br><br>
+
+        <label>Ημερομηνία αναχώρησης:</label><br>
+        <input type="date"><br><br>
+
+        <label>Τύπος ταξιδιού:</label><br>
+        <input type="radio" name="type" value="individual">
+        Ατομικό
+
+        <input type="radio" name="type" value="family">
+        Οικογενειακό
+
+        <br><br>
+
+        <label>Πρόσθετες υπηρεσίες:</label><br>
+        <input type="checkbox" name="service" value="breakfast">
+        Πρωινό
+
+        <input type="checkbox" name="service" value="tour">
+        Ξενάγηση
+
+        <br><br>
+
+        <input type="submit" value="Αποστολή">
+
+    </form>
+
+    <hr>
+
+    <p class="footer">
+        Ταξίδια Παντού – Ταξιδέψτε με ασφάλεια και άνεση!
+    </p>
+
+</body>
+</html>

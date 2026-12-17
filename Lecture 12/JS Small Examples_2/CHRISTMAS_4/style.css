@@ -1,0 +1,50 @@
+
+body {
+    background-color: #e8f5e9;
+    font-family: Arial;
+    text-align: center;
+}
+
+h1 {
+    color: darkred;
+}
+
+.form {
+    background-color: white;
+    width: 350px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 2px solid darkgreen;
+    border-radius: 15px;
+}
+
+select {
+    padding: 8px;
+    width: 220px;
+}
+
+button {
+    background-color: darkgreen;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#card {
+    width: 350px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    border: 3px solid darkred;
+    border-radius: 15px;
+}
+
+#title {
+    color: darkred;
+}
+
+#image {
+    font-size: 70px;
+}

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Άθροισμα αριθμών από το 1 έως το Ν</title>
+</head>
+<body>
+  <h1>Άθροισμα αριθμών από το 1 έως το Ν</h1>
+
+  <label for="number">Δώσε έναν ακέραιο Ν από 1 έως 1000</label>
+  <input type="number" id="number" min="1" max="1000" step="1">
+  <button type="button" onclick="sumToN()">Υπολόγισε το άθροισμα</button>
+  <p id="result"></p>
+
+  <script>
+    function sumToN() {
+      const n = document.getElementById("number").valueAsNumber;
+      const result = document.getElementById("result");
+
+      if (!Number.isInteger(n) || n < 1 || n > 1000) {
+        result.textContent = "Δώσε έναν ακέραιο από 1 έως 1000.";
+        return;
+      }
+
+      // Το άθροισμα ξεκινά από 0. Σε κάθε επανάληψη προσθέτουμε την τρέχουσα τιμή του i.
+      let sum = 0;
+      for (let i = 1; i <= n; i++) {
+        sum = sum + i;
+      }
+
+      result.textContent = "Άθροισμα από το 1 έως το " + n + ": " + sum;
+    }
+  </script>
+</body>
+</html>

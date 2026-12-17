@@ -1,0 +1,53 @@
+
+body {
+    background-color: #e8f5e9;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.card {
+    background-color: white;
+    width: 400px;
+    margin: 40px auto;
+    padding: 20px;
+    border: 3px solid #b71c1c;
+    border-radius: 20px;
+}
+
+h1 {
+    color: #b71c1c;
+}
+
+h2 {
+    color: #2e7d32;
+}
+
+img {
+    width: 200px;
+    height: 200px;
+}
+
+p {
+    font-size: 18px;
+    color: #333333;
+}
+
+button {
+    background-color: #2e7d32;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1b5e20;
+}
+
+#wish {
+    color: #b71c1c;
+    font-weight: bold;
+    font-size: 20px;
+}

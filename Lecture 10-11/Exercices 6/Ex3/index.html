@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Άσκηση 3 - Κάρτα Ανακοίνωσης</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Πίνακας Ανακοινώσεων Εργαστηρίου</h1>
+
+        <section class="controls">
+            <div class="control-item">
+                <label for="fontSizeSelect">Μέγεθος κειμένου:</label>
+                <select id="fontSizeSelect">
+                    <option value="16px">Κανονικό (16px)</option>
+                    <option value="20px">Μεσαίο (20px)</option>
+                    <option value="24px">Μεγάλο (24px)</option>
+                </select>
+            </div>
+
+            <div class="control-item">
+                <label for="bgColorSelect">Χρώμα κάρτας:</label>
+                <select id="bgColorSelect">
+                    <option value="#ffffff">Λευκό</option>
+                    <option value="#eaf2ff">Απαλό Μπλε</option>
+                    <option value="#fff8e1">Απαλό Κίτρινο</option>
+                </select>
+            </div>
+
+            <div class="buttons">
+                <button type="button" id="showButton">Εμφάνιση Λεπτομερειών</button>
+                <button type="button" id="hideButton">Απόκρυψη Λεπτομερειών</button>
+            </div>
+        </section>
+
+        <article id="noticeCard">
+            <h2>Εργαστήριο JavaScript – Παρασκευή</h2>
+            <p id="previewText">
+                Το επόμενο εργαστήριο θα πραγματοποιηθεί κανονικά στην αίθουσα Η/Υ 2.
+            </p>
+            <div id="extraDetails">
+                <p><strong>Ώρα:</strong> 18:00 – 20:30</p>
+                <p><strong>Απαραίτητα:</strong> Φέρτε τον φάκελο με τις ασκήσεις CSS και HTML.</p>
+            </div>
+        </article>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

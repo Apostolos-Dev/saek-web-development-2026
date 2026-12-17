@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <title>Χριστουγεννιάτικη Κάρτα</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>🎄 Δημιούργησε την κάρτα σου! 🎄</h1>
+
+    <div class="form">
+
+        <p>Επίλεξε μια ευχή:</p>
+
+        <select id="wish">
+            <option value="Καλά Χριστούγεννα!">Καλά Χριστούγεννα!</option>
+            <option value="Χρόνια Πολλά!">Χρόνια Πολλά!</option>
+            <option value="Ευτυχισμένο το Νέο Έτος!">Ευτυχισμένο το Νέο Έτος!</option>
+        </select>
+
+        <p>Επίλεξε φόντο:</p>
+
+        <select id="color">
+            <option value="lightpink">Ροζ</option>
+            <option value="lightblue">Γαλάζιο</option>
+            <option value="lightyellow">Κίτρινο</option>
+            <option value="lightgreen">Πράσινο</option>
+        </select>
+
+        <p>Επίλεξε διακοσμητικό:</p>
+
+        <select id="decoration">
+            <option value="🎄">Χριστουγεννιάτικο δέντρο</option>
+            <option value="⭐">Αστέρι</option>
+            <option value="🎁">Δώρο</option>
+            <option value="❄️">Χιονονιφάδα</option>
+        </select>
+
+        <br><br>
+
+        <button onclick="createCard()">Δημιούργησε κάρτα</button>
+
+    </div>
+
+    <div id="card">
+        <h2 id="title">Η κάρτα σου θα εμφανιστεί εδώ!</h2>
+        <p id="image">🎅</p>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

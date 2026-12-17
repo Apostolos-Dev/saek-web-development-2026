@@ -1,0 +1,71 @@
+body {
+    font-family: Arial;
+    background-color: #eeeeee;
+    margin: 20px;
+}
+
+h1 {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+h2 {
+    color: navy;
+}
+
+img {
+    width: 200px;
+    height: 150px;
+    border: 2px solid black;
+}
+
+.city {
+    background-color: white;
+    padding: 10px;
+    margin: 10px;
+}
+
+#offers {
+    background-color: lightblue;
+    width: 100%;
+    text-align: center;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+}
+
+th {
+    background-color: navy;
+    color: white;
+}
+
+form {
+    background-color: white;
+    border: 1px solid gray;
+    padding: 15px;
+}
+
+input[type="text"],
+input[type="email"] {
+    width: 90%;
+    padding: 8px;
+}
+
+input[type="submit"] {
+    background-color: blue;
+    color: white;
+    padding: 10px;
+    border: none;
+}
+
+.footer {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}

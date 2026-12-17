@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <title>Άσκηση 4</title>
+  <style>
+    body { text-align: center; padding-top: 50px; font-family: Arial; }
+  </style>
+</head>
+<body>
+
+  <input type="number" id="arithmos" placeholder="Βάλε αριθμό">
+  <button onclick="ypologise()">Υπολόγισε</button>
+
+  <h2 id="apotelesma"></h2>
+
+  <script>
+    function ypologise() {
+      let x = document.getElementById("arithmos").value;
+      document.getElementById("apotelesma").innerHTML = x * 2;    }
+  </script>
+
+</body>
+</html>

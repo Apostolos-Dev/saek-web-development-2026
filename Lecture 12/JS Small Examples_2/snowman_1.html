@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <title>Ντύσε τον Χιονάνθρωπο</title>
+    
+    <style>
+        /* 1. ΒΑΣΙΚΟ ΣΤΥΛ ΣΕΛΙΔΑΣ */
+        body {
+            background-color: #1e3799; /* Χειμωνιάτικο μπλε φόντο */
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding-top: 30px;
+        }
+
+        /* 2. ΤΟ ΣΩΜΑ ΤΟΥ ΧΙΟΝΑΝΘΡΩΠΟΥ (CSS Κύκλοι) */
+        .snowman {
+            margin: 20px auto;
+            width: 200px;
+        }
+
+        .head {
+            width: 80px;
+            height: 80px;
+            background-color: white;
+            border-radius: 50%; /* Κάνει το τετράγωνο κύκλο! */
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .body {
+            width: 130px;
+            height: 130px;
+            background-color: white;
+            border-radius: 50%;
+            margin: -10px auto 0 auto; /* Για να ενωθεί λίγο με το κεφάλι */
+            padding-top: 20px;
+        }
+
+        /* 3. ΤΑ ΑΞΕΣΟΥΑΡ (Αρχικά είναι κρυμμένα με display: none) */
+        .hat {
+            width: 60px;
+            height: 40px;
+            background-color: black;
+            margin: 0 auto -5px auto;
+            border-bottom: 8px solid red; /* Κόκκινη κορδέλα */
+            display: none; /* Κρυφό στην αρχή */
+        }
+
+        .scarf {
+            width: 85px;
+            height: 18px;
+            background-color: #e55039; /* Κόκκινο κασκόλ */
+            border-radius: 10px;
+            margin: -12px auto -5px auto;
+            position: relative;
+            z-index: 2; /* Για να φαίνεται πάνω από το σώμα */
+            display: none; /* Κρυφό στην αρχή */
+        }
+
+        .button-dot {
+            width: 15px;
+            height: 15px;
+            background-color: #0c2461;
+            border-radius: 50%;
+            margin: 15px auto;
+            display: none; /* Κρυφό στην αρχή */
+        }
+
+        /* 4. ΤΑ ΚΟΥΜΠΙΑ ΕΛΕΓΧΟΥ */
+        button {
+            background-color: #f6b93b;
+            border: none;
+            padding: 12px 20px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 8px;
+            cursor: pointer;
+            margin: 5px;
+        }
+
+        button:hover {
+            background-color: #fa983a;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>⛄ Ντύσε τον Χιονάνθρωπο!</h1>
+
+    <!-- ΚΟΥΜΠΙΑ ΠΟΥ ΚΑΛΟΥΝ ΤΗΝ JAVASCRIPT -->
+    <div>
+        <button onclick="toggleHat()">🎩 Καπέλο</button>
+        <button onclick="toggleScarf()">🧣 Κασκόλ</button>
+        <button onclick="toggleButtons()">🔵 Κουμπιά</button>
+    </div>
+
+    <!-- Ο ΧΙΟΝΑΝΘΡΩΠΟΣ ΜΑΣ -->
+    <div class="snowman">
+        <div id="myHat" class="hat"></div>
+        <div class="head">
+            <!-- Μάτια & Μύτη με απλό κείμενο/emojis -->
+            <div style="padding-top: 25px; color: black; font-weight: bold;">• 🥕 •</div>
+        </div>
+        <div id="myScarf" class="scarf"></div>
+        <div class="body">
+            <div class="button-dot"></div>
+            <div class="button-dot"></div>
+            <div class="button-dot"></div>
+        </div>
+    </div>
+
+    <script>
+        // 5. Η ΛΟΓΙΚΗ ΤΗΣ JAVASCRIPT
+
+        // Συνάρτηση για το Καπέλο
+        function toggleHat() {
+            let hat = document.getElementById("myHat");
+            
+            // Αν είναι κρυφό, εμφάνισέ το. Αλλιώς, κρύψ' το!
+            if (hat.style.display === "block") {
+                hat.style.display = "none";
+            } else {
+                hat.style.display = "block";
+            }
+        }
+
+        // Συνάρτηση για το Κασκόλ
+        function toggleScarf() {
+            let scarf = document.getElementById("myScarf");
+            
+            if (scarf.style.display === "block") {
+                scarf.style.display = "none";
+            } else {
+                scarf.style.display = "block";
+            }
+        }
+
+        // Συνάρτηση για τα Κουμπιά (Εδώ χρησιμοποιούμε querySelectorAll γιατί είναι πολλά!)
+        function toggleButtons() {
+            let dots = document.querySelectorAll(".button-dot");
+            
+            // Για κάθε κουμπάκι ξεχωριστά, κάνε την ίδια αλλαγή
+            dots.forEach(function(dot) {
+                if (dot.style.display === "block") {
+                    dot.style.display = "none";
+                } else {
+                    dot.style.display = "block";
+                }
+            });
+        }
+    </script>
+
+</body>
+</html>

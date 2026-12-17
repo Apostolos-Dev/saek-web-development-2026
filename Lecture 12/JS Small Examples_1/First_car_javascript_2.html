@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <title>Αυτοκίνητο Μπρος - Πίσω</title>
+
+  <style>
+    /* Βασικές ρυθμίσεις για όλη τη σελίδα */
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding-top: 40px;
+    }
+
+    /* Ο δρόμος μέσα στον οποίο κινείται το αυτοκίνητο */
+    #dromos {
+      width: 600px;                     /* Το πλάτος του δρόμου (από 0px έως 600px) */
+      height: 80px;                     /* Το ύψος του δρόμου */
+      margin: 30px auto;                /* Κεντράρισμα στη σελίδα */
+      background-color: #f0f0f0;        /* Απαλό γκρι χρώμα για να φαίνονται καθαρά τα όρια του δρόμου */
+      border-bottom: 6px dashed black;  /* Η διακεκομμένη γραμμή του δρόμου */
+      position: relative;               /* Σημείο αναφοράς για το αυτοκίνητο */
+      
+      /* ΣΗΜΕΙΩΣΗ: Δεν βάζουμε overflow: hidden, ώστε να βλέπουν οι μαθητές
+         ότι το αυτοκίνητο όντως βγαίνει έξω από τα όρια του δρόμου! */
+    }
+
+    /* Το αυτοκίνητο (emoji) */
+    #amaksi {
+      font-size: 60px;    /* Μέγεθος αυτοκινήτου δεν ειναι εικόνα αλλα emoji */
+      position: absolute; /* Ελεύθερη κίνηση με συντεταγμένες */
+      left: 0px;        /* Αρχική θέση στη μέση του δρόμου */
+      transition: 0.2s;   /* Ομαλή κίνηση */
+    }
+
+    /* Μορφοποίηση κουμπιών */
+    button {
+      padding: 12px 24px;
+      font-size: 18px;
+      margin: 10px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Οδήγησε το Αυτοκίνητο!</h1>
+
+  <!-- Ο δρόμος και το αυτοκίνητο -->
+  <div id="dromos">
+    <!--  Windows + . (τελεία) για να επιλογή emoji -->
+    <div id="amaksi">🚗</div>
+  </div>
+
+  <!-- Τα κουμπιά ελέγχου -->
+  <button onclick="aristera()">⬅️ Μπρος</button>
+  <button onclick="deksia()">Πίσω ➡️</button>
+
+  <script>
+    // Αποθηκεύουμε την αρχική θέση του αυτοκινήτου (250 pixels από την αρχή του δρόμου)
+    let thesi = 250;
+
+    // Συνάρτηση για κίνηση δεξιά (Μπρος)
+    function deksia() {
+      // Προσθέτουμε 40 pixels 
+      //if (thesi + 40 <= 510){
+      thesi = thesi + 40; 
+      document.getElementById("amaksi").style.left = thesi + "px";
+      }
+   
+
+    // Συνάρτηση για κίνηση αριστερά (Πίσω)
+    function aristera() {
+      // Αφαιρούμε 40 pixels 
+      // if (thesi - 40 >= 10) {
+      thesi = thesi - 40; 
+      document.getElementById("amaksi").style.left = thesi + "px";
+    }
+  </script>
+
+</body>
+</html>
