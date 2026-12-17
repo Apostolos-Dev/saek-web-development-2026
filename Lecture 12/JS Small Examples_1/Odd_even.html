@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <title>Odd or Even</title>
+</head>
+<body>
+    <h2>Έλεγχος άρτιου ή περιττού αριθμού</h2>
+    <input type="number" id="number" placeholder="Δώσε έναν αριθμό">
+    <button onclick="checkNumber()">Έλεγχος</button>
+    <h3 id="apotelesma"></h3>
+
+    <script>
+        function checkNumber() {
+            let x = Number(document.getElementById("number").value);
+
+            if (x % 2 == 0) {
+                document.getElementById("apotelesma").innerHTML = "Άρτιος";
+            } else {
+                document.getElementById("apotelesma").innerHTML = "Περιττός";
+            }
+        }
+    </script>
+</body>
+</html>

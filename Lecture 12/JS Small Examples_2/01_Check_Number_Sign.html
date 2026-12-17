@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Πρόσημο αριθμού</title>
+</head>
+<body>
+  <h1>Πρόσημο αριθμού</h1>
+
+  <label for="number">Δώσε έναν αριθμό</label>
+  <input type="number" id="number" step="any">
+  <button type="button" onclick="checkSign()">Έλεγχος</button>
+  <p id="result"></p>
+
+  <script>
+    function checkSign() {
+      // Η valueAsNumber διαβάζει την τιμή ως αριθμό. Αν το πεδίο είναι κενό, δίνει NaN.
+      const number = document.getElementById("number").valueAsNumber;
+      const result = document.getElementById("result");
+
+      if (Number.isNaN(number)) {
+        result.textContent = "Δώσε έναν αριθμό.";
+        return;
+      }
+
+      // Συγκρίνουμε τον αριθμό με το μηδέν.
+      if (number > 0) {
+        result.textContent = "Θετικός αριθμός";
+      } else if (number < 0) {
+        result.textContent = "Αρνητικός αριθμός";
+      } else {
+        result.textContent = "Μηδέν";
+      }
+    }
+  </script>
+</body>
+</html>

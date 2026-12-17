@@ -1,0 +1,188 @@
+/* Καθολική ρύθμιση Box Model */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", serif;
+    background-color: #eef1f5;
+    color: #2b2b2b;
+    padding: 30px 0;
+}
+
+/* Κεντρικός περιέκτης με Box Model και κεντράρισμα */
+#wrapper {
+    width: 920px;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #ffffff;
+    padding: 25px;
+    border: 1px solid #d0d0d0;
+    border-radius: 8px;
+    box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+header {
+    text-align: center;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #2e7d32;
+    margin-bottom: 25px;
+}
+
+#main-title {
+    font-size: 2.2em;
+    color: #1b5e20;
+    text-shadow: 2px 2px 4px #cccccc;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    font-style: italic;
+    color: #555555;
+    font-size: 1.05em;
+}
+
+h2 {
+    color: #1b5e20;
+    font-size: 1.5em;
+    margin: 25px 0 15px 0;
+}
+
+.intro p {
+    text-align: justify;
+    line-height: 1.6;
+    font-size: 1em;
+}
+
+/* Κουτί επισήμανσης με 4 τιμές padding */
+.highlight-box {
+    background-color: #e8f5e9;
+    padding: 15px 25px 15px 20px; /* top right bottom left */
+    border: 1px solid #a5d6a7;
+    border-left: 5px solid #2e7d32;
+    margin: 20px 0;
+    border-radius: 4px;
+}
+
+/* Ενότητα Καρτών */
+.books-section {
+    text-align: center;
+}
+
+.books-section h2 {
+    text-align: left;
+}
+
+.book-card {
+    display: inline-block;
+    width: 265px;
+    vertical-align: top;
+    text-align: left;
+    background-color: #fafafa;
+    padding: 15px;
+    margin: 10px;
+    border: 2px solid #cccccc;
+    border-radius: 8px;
+    box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.category-tag {
+    display: inline-block;
+    width: 110px;
+    text-align: center;
+    background-color: #ff9800;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 0.8em;
+    font-weight: bold;
+    padding: 4px 0;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+.book-card h3 {
+    font-size: 1.2em;
+    margin-bottom: 8px;
+    color: #222222;
+}
+
+.book-card p {
+    font-size: 0.9em;
+    line-height: 1.4;
+    margin-bottom: 12px;
+}
+
+.price {
+    font-size: 1.25em;
+    font-weight: bold;
+    color: #2e7d32;
+}
+
+/* Σύνδεσμος-κουμπί και 4 ψευδοκλάσεις */
+a.btn-details:link,
+a.btn-details:visited {
+    display: inline-block;
+    width: 100%;
+    padding: 10px 0;
+    background-color: #2e7d32;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+a.btn-details:hover {
+    background-color: #1b5e20;
+}
+
+a.btn-details:active {
+    background-color: #ff9800;
+}
+
+/* Λίστα */
+ul.categories {
+    list-style-type: square;
+    padding-left: 25px;
+    margin-bottom: 25px;
+    line-height: 1.8;
+    color: #333333;
+}
+
+/* Πίνακας */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+}
+
+table, th, td {
+    border: 1px solid #444444;
+}
+
+th {
+    background-color: #2e7d32;
+    color: white;
+    padding: 12px;
+    text-align: center;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+}
+
+table tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+footer {
+    text-align: center;
+    padding-top: 15px;
+    border-top: 1px solid #cccccc;
+    font-size: 0.9em;
+    color: #666666;
+}

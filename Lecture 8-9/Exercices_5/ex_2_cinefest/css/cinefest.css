@@ -1,0 +1,262 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Προεπιλογή (Mobile: έως 480px) */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f4f4;
+    color: #222222;
+}
+
+.site-header {
+    background-color: #880e4f;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+.site-header h1 {
+    font-size: 2em;
+    margin-bottom: 6px;
+}
+
+/* --- Πτυσσόμενο Μενού (Dropdown) --- */
+.main-nav {
+    background-color: #4a072b;
+    text-align: center;
+}
+
+.main-nav ul {
+    list-style-type: none;
+}
+
+.menu-item {
+    position: relative;
+    display: inline-block;
+}
+
+.menu-item > a {
+    display: inline-block;
+    padding: 14px 20px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu-item > a:hover {
+    background-color: #ad1457;
+}
+
+.submenu {
+    display: none;       /* Αρχικά κρυφό */
+    position: absolute;  /* Ανοίγει πάνω από το περιεχόμενο */
+    top: 100%;
+    left: 0;
+    min-width: 170px;
+    background-color: #262626;
+    z-index: 5;
+    text-align: left;
+}
+
+.submenu a {
+    display: block;
+    padding: 12px 15px;
+    color: white;
+    text-decoration: none;
+    border-bottom: 1px solid #444444;
+}
+
+.submenu a:hover {
+    background-color: #880e4f;
+}
+
+.menu-item:hover .submenu {
+    display: block;      /* Εμφανίζεται στο hover */
+}
+
+/* --- Κύριο Περιεχόμενο & Flexbox --- */
+.container {
+    width: 100%;
+    padding: 20px;
+}
+
+h2 {
+    color: #880e4f;
+    margin: 20px 0 15px 0;
+}
+
+.movies-grid {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+/* Mobile: 1 κάρτα ανά γραμμή */
+.movie-card {
+    width: 100%;
+    padding: 10px;
+}
+
+.card-inner {
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    padding: 18px;
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.08);
+    height: 100%;
+}
+
+.genre-tag {
+    display: inline-block;
+    padding: 4px 10px;
+    background-color: #fce4ec;
+    color: #880e4f;
+    font-size: 0.8em;
+    font-weight: bold;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+.card-inner h3 {
+    color: #222222;
+    margin-bottom: 10px;
+}
+
+.card-inner p {
+    font-size: 0.92em;
+    margin-bottom: 12px;
+    line-height: 1.45;
+}
+
+.ticket-price {
+    font-weight: bold;
+    color: #2e7d32;
+    font-size: 1.05em;
+}
+
+/* Σύνδεσμος-κουμπί */
+a.btn {
+    display: inline-block;
+    width: 100%;
+    padding: 10px;
+    background-color: #880e4f;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+a.btn:hover {
+    background-color: #560027;
+}
+
+/* --- Φόρμα με Attribute Selectors --- */
+fieldset {
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.08);
+    margin-top: 15px;
+}
+
+legend {
+    font-weight: bold;
+    font-size: 1.2em;
+    color: #880e4f;
+    padding: 0 8px;
+}
+
+.form-row {
+    margin-bottom: 15px;
+}
+
+label {
+    display: inline-block;
+    width: 165px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="date"],
+input[type="number"] {
+    width: 240px;
+    padding: 8px;
+    border: 1px solid #999999;
+    border-radius: 4px;
+}
+
+input[type="submit"] {
+    background-color: #2e7d32;
+    color: white;
+    padding: 10px 22px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #1b5e20;
+}
+
+.site-footer {
+    background-color: #4a072b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* --- Position: Fixed & z-index --- */
+.back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 10;
+    background-color: #111111;
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.back-to-top:hover {
+    background-color: #880e4f;
+}
+
+/* --- Media Queries --- */
+
+/* Tablet (481px έως 960px) */
+@media only screen and (min-width: 481px) and (max-width: 960px) {
+    body {
+        background-color: #f3edf7;
+    }
+
+    /* 2 κάρτες ανά γραμμή */
+    .movie-card {
+        width: 50%;
+    }
+}
+
+/* Desktop (961px και πάνω) */
+@media only screen and (min-width: 961px) {
+    body {
+        background-color: #eeeeee;
+    }
+
+    .container {
+        width: 960px;
+        margin: 0 auto;
+    }
+
+    /* 4 κάρτες ανά γραμμή */
+    .movie-card {
+        width: 25%;
+    }
+}

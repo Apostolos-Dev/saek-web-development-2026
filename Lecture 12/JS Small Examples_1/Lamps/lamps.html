@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <title>Άσκηση 6 - Εικόνες</title>
+  <style>
+    body {
+      text-align: center;
+      padding-top: 50px;
+      font-family: Arial, sans-serif;
+      background-color: white;
+      color: black;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 16px;
+      margin: 10px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <h2 id="titlos">Επιλογή Κατάστασης</h2>
+
+  <!-- Αρχική εικόνα -->
+  <img id="lampa" src="default.jpg" width="150">
+  <br>
+
+  <button onclick="anapse()">Άναψε</button>
+  <button onclick="svise()">Σβήσε</button>
+  <button onclick="arxiki()">Αρχική</button>
+
+  <script>
+    function anapse() {
+      document.getElementById("lampa").src = "on.jpg";
+      document.body.style.backgroundColor = "lightyellow";
+      document.body.style.color = "black";
+      document.getElementById("titlos").innerHTML = "Το φως είναι αναμμένο!";
+    }
+
+    function svise() {
+      document.getElementById("lampa").src = "off.jpg";
+      document.body.style.backgroundColor = "#333333";
+      document.body.style.color = "white";
+      document.getElementById("titlos").innerHTML = "Το φως έσβησε!";
+    }
+
+    function arxiki() {
+      document.getElementById("lampa").src = "default.jpg";
+      document.body.style.backgroundColor = "white";
+      document.body.style.color = "black";
+      document.getElementById("titlos").innerHTML = "Επιλογή Κατάστασης";
+    }
+  </script>
+
+</body>
+</html>

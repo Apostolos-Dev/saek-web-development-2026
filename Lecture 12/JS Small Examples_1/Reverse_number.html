@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Αντιστροφή αριθμού</title>
+</head>
+<body>
+    <h2>Αντιστροφή διψήφιου αριθμού</h2>
+
+    <input type="number" id="number" placeholder="Δώσε έναν αριθμό">
+    <button onclick="reverseNumber()">Αντιστροφή</button>
+
+    <h3 id="apotelesma"></h3>
+
+    <script>
+        function reverseNumber() {
+            let x = Number(document.getElementById("number").value);
+
+            let d = Math.floor(x / 10); // DIV 
+            let m = x % 10;
+            x = m * 10 + d;
+
+            document.getElementById("apotelesma").innerHTML = x;
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <title>Το πρώτο μου αυτοκίνητο</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #eeeeee;
+        }
+
+        #road {
+            width: 500px;
+            height: 180px;
+            margin: 30px auto;
+            background-color: #555555;
+            border-top: 5px dashed white;
+            border-bottom: 5px dashed white;
+            position: relative;
+        }
+
+        #car {
+            width: 70px;
+            height: 40px;
+            background-color: red;
+            border-radius: 10px;
+            position: absolute;
+            left: 215px;
+            top: 70px;
+            text-align: center;
+            line-height: 40px;
+            font-size: 30px;
+        }
+
+        button {
+            padding: 10px 18px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Το αυτοκίνητό μου</h1>
+    <p>Χρησιμοποίησε τα βελάκια ← και → για να κινήσεις το αυτοκίνητο.</p>
+
+    <div id="road">
+        <div id="car">🚗</div>
+    </div>
+
+    <button onclick="resetCar()">Επανεκκίνηση</button>
+
+    <script>
+        // Βρίσκουμε το αυτοκίνητο στη σελίδα
+        let car = document.getElementById("car");
+
+        // Αρχική θέση του αυτοκινήτου
+        let position = 215;
+
+        // Όταν πατάμε ένα πλήκτρο
+        document.addEventListener("keydown", function(event) {
+
+            // Αν πατήσουμε το δεξί βελάκι
+            if (event.key === "ArrowRight") {
+                position = position + 10;
+            }
+
+            // Αν πατήσουμε το αριστερό βελάκι
+            if (event.key === "ArrowLeft") {
+                position = position - 10;
+            }
+
+            // Ελέγχουμε να μην βγει το αυτοκίνητο έξω από τον δρόμο
+            if (position < 0) {
+                position = 0;
+            }
+
+            if (position > 430) {
+                position = 430;
+            }
+
+            // Αλλάζουμε τη θέση του αυτοκινήτου
+            car.style.left = position + "px";
+        });
+
+        // Επαναφορά του αυτοκινήτου στην αρχική θέση
+        function resetCar() {
+            position = 215;
+            car.style.left = position + "px";
+        }
+    </script>
+
+</body>
+</html>

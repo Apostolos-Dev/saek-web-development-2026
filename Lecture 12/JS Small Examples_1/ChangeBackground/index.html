@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+	<meta charset="UTF-8">
+	<title>Icon Paradise</title>
+	
+	<style>
+		body {
+			background-size: cover;
+			background-repeat: no-repeat;
+			background-position: center;
+			min-height: 100vh;
+		}
+
+		h1 {
+			text-align: center;
+			background-color: white;
+		}
+
+		table {
+			margin: 30px auto;
+			border: 4px solid black;
+			background-color: white;
+		}
+
+		td img {
+			width: 100px;
+			height: 100px;
+		}
+	</style>
+
+	<script>
+		function imagechange(eikona) {
+			document.body.style.backgroundImage = "url('" + eikona + "')";
+		}
+	</script>
+</head>
+<body>
+
+	<hr>
+	<h1>~ Icon Paradise ~</h1>
+	<hr>
+
+	<table> 
+		<tr> 
+			<th>SELECT IMAGE FOR BACKGROUND</th>
+		</tr>
+		<tr> 
+			<td> 
+				<img src="image/olympiacos.jpg" 
+					onmouseover="imagechange('image/olympiacos.jpg')"
+					onmouseout="imagechange('red')" alt="">
+				<img src="image/despicable.jpg" onmouseover="imagechange('image/despicable.jpg')" onmouseout="imagechange('red')" alt="">
+				<img src="image/photography.jpg" onmouseover="imagechange('image/photography.jpg')" onmouseout="imagechange('red')" alt="">
+				<img src="image/desktop.jpg" onmouseover="imagechange('image/desktop.jpg')" onmouseout="imagechange('red')" alt="">
+			</td>
+		</tr>
+	</table>
+
+</body>
+</html>

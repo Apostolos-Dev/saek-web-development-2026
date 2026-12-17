@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CineFest Αθήνας - Φεστιβάλ Κινηματογράφου</title>
+    <link rel="stylesheet" type="text/css" href="css/cinefest.css" />
+</head>
+<body id="top">
+
+    <header class="site-header">
+        <h1>CineFest Αθήνας</h1>
+        <p>Ετήσιο Φεστιβάλ Ανεξάρτητου &amp; Ευρωπαϊκού Κινηματογράφου</p>
+    </header>
+
+    <nav class="main-nav">
+        <ul>
+            <li class="menu-item"><a href="#top">Αρχική</a></li>
+            <li class="menu-item">
+                <a href="#screenings">Προβολές ▾</a>
+                <div class="submenu">
+                    <a href="#drama">Δράμα</a>
+                    <a href="#comedy">Κωμωδία</a>
+                    <a href="#documentary">Ντοκιμαντέρ</a>
+                </div>
+            </li>
+            <li class="menu-item"><a href="#tickets">Εισιτήρια</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+        <section id="screenings">
+            <h2>Κύριες Προβολές Εβδομάδας</h2>
+            <div class="movies-grid">
+                <article class="movie-card" id="drama">
+                    <div class="card-inner">
+                        <span class="genre-tag">Δράμα</span>
+                        <h3>Νύχτες στην Πόλη</h3>
+                        <p>Αίθουσα 1 – 20:00. Ένα σύγχρονο αστικό δράμα για τις ανθρώπινες επιλογές.</p>
+                        <p class="ticket-price">Εισιτήριο: 8€</p>
+                        <a href="#tickets" class="btn">Κράτηση Θέσης</a>
+                    </div>
+                </article>
+
+                <article class="movie-card" id="comedy">
+                    <div class="card-inner">
+                        <span class="genre-tag">Κωμωδία</span>
+                        <h3>Καφές στις Εννιά</h3>
+                        <p>Αίθουσα 2 – 21:30. Μια ανάλαφρη ευρωπαϊκή κωμωδία παρεξηγήσεων.</p>
+                        <p class="ticket-price">Εισιτήριο: 8€</p>
+                        <a href="#tickets" class="btn">Κράτηση Θέσης</a>
+                    </div>
+                </article>
+
+                <article class="movie-card" id="documentary">
+                    <div class="card-inner">
+                        <span class="genre-tag">Ντοκιμαντέρ</span>
+                        <h3>Ήχοι της Θάλασσας</h3>
+                        <p>Θερινή Αίθουσα – 20:30. Οδοιπορικό στους μουσικούς και τα νησιά του Αιγαίου.</p>
+                        <p class="ticket-price">Εισιτήριο: 7€</p>
+                        <a href="#tickets" class="btn">Κράτηση Θέσης</a>
+                    </div>
+                </article>
+
+                <article class="movie-card">
+                    <div class="card-inner">
+                        <span class="genre-tag">Μικρού Μήκους</span>
+                        <h3>Νέοι Δημιουργοί</h3>
+                        <p>Αίθουσα 1 – 18:30. Συλλογή από 5 βραβευμένες ταινίες νέων σκηνοθετών.</p>
+                        <p class="ticket-price">Εισιτήριο: 6€</p>
+                        <a href="#tickets" class="btn">Κράτηση Θέσης</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="tickets">
+            <h2>Φόρμα Κράτησης Εισιτηρίων</h2>
+            <form action="#" method="POST">
+                <fieldset>
+                    <legend>Στοιχεία Κράτησης</legend>
+
+                    <div class="form-row">
+                        <label for="viewer">Ονοματεπώνυμο:</label>
+                        <input type="text" id="viewer" name="viewer" placeholder="π.χ. Κώστας Νικολάου" required />
+                    </div>
+
+                    <div class="form-row">
+                        <label for="showdate">Ημερομηνία:</label>
+                        <input type="date" id="showdate" name="showdate" required />
+                    </div>
+
+                    <div class="form-row">
+                        <label for="seats">Αριθμός Εισιτηρίων:</label>
+                        <input type="number" id="seats" name="seats" min="1" max="8" value="2" />
+                    </div>
+
+                    <div class="form-row">
+                        <input type="submit" value="Ολοκλήρωση Κράτησης" />
+                    </div>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 CineFest Αθήνας. Όλα τα δικαιώματα διατηρούνται.</p>
+    </footer>
+
+    <!-- Σταθερό κουμπί επιστροφής στην κορυφή -->
+    <a href="#top" class="back-to-top">▲ Πάνω</a>
+
+</body>
+</html>

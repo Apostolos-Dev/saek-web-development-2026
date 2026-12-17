@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Μεγαλύτερος από τρεις αριθμούς</title>
+</head>
+<body>
+  <h1>Μεγαλύτερος από τρεις αριθμούς</h1>
+
+  <p>
+    <label for="first">Πρώτος αριθμός</label>
+    <input type="number" id="first" step="any">
+  </p>
+  <p>
+    <label for="second">Δεύτερος αριθμός</label>
+    <input type="number" id="second" step="any">
+  </p>
+  <p>
+    <label for="third">Τρίτος αριθμός</label>
+    <input type="number" id="third" step="any">
+  </p>
+  <button type="button" onclick="findLargest()">Βρες τον μεγαλύτερο</button>
+  <p id="result"></p>
+
+  <script>
+    function findLargest() {
+      const first = document.getElementById("first").valueAsNumber;
+      const second = document.getElementById("second").valueAsNumber;
+      const third = document.getElementById("third").valueAsNumber;
+      const result = document.getElementById("result");
+
+      // Με το || αρκεί ένα πεδίο να είναι κενό για να εμφανιστεί το μήνυμα.
+      if (Number.isNaN(first) || Number.isNaN(second) || Number.isNaN(third)) {
+        result.textContent = "Συμπλήρωσε και τους τρεις αριθμούς.";
+        return;
+      }
+
+      // Ξεκινάμε με τον πρώτο αριθμό και ενημερώνουμε το μέγιστο σε κάθε σύγκριση.
+      let largest = first;
+      if (second > largest) {
+        largest = second;
+      }
+      if (third > largest) {
+        largest = third;
+      }
+
+      result.textContent = "Μεγαλύτερος αριθμός: " + largest;
+    }
+  </script>
+</body>
+</html>
